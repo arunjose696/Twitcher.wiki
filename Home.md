@@ -4,9 +4,9 @@ Weekly report_(20/04/2022 - 27/04/2022)
 
 Task Completed
 
-*Team presentation
-*Main page skeleton with 2 buttons
-*Blogpost on the team presentation
+Team presentation
+Main page skeleton with 2 buttons
+Blogpost on the team presentation
 
 InProgress
 
