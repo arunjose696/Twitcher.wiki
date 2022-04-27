@@ -13,9 +13,9 @@ Safe, Bird Tracking and Money Control).
 * is that it gives individual the way to explore the different types of birds existing.
 * Division of roles: We divided roles among us (Product owner, Product developer, Scrum Master & Customer)
 * Division of tasks between group members according to their expertise: Activities divided into three major tasks and into many subtasks to keep the tracking of major ones.
-* 1. Blog post and data collection
-* 2. Software development and designing of application
-* 3. Operations and task tracking 
+  1. Blog post and data collection 
+  2. Software development and designing of application
+  3. Operations and task tracking 
 * Selection of team name: Every group member suggested different names for the team in which BirdE, Trackers, Falcon, Birdswatcher, Birdseye and Twitcher were included. 
 * We selected Twitcher because of its meaning and also majority of members voted for this name. Twitcher is basically a birdwatcher whose main aim is to collect the sightings of rare birds.
 * Did the same thing for Logo and finalized the logo as well after considering multiple options and detailed research on the logo of few well known Bird tracking applications
