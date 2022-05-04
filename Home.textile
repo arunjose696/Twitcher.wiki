@@ -39,6 +39,7 @@ Done-
 7)Understanding of GitHub (<b>Maira and Arslan</b>)
             a)Push, Pull, Commit and Edit
             b)Merge a pull request
+8)Upgrading the logo design (<b>Maira, Arslan</b>)
 
 In-progress
 1)Have to make changes in Layout to make image and text horizontally aligned(<b>Arun</b>)
