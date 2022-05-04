@@ -43,7 +43,7 @@ Done-
 In-progress
 1)Have to make changes in Layout to make image and text horizontally aligned(<b>Arun</b>)
 2)To add splash screen(<b>Arun</b>)
-3)Add background images, Colors etc (Arslan, Reshma, Maira)
+3)Add background images, Colors etc. (Arslan, Reshma, Maira)
 
 Next
 1)Capture data of fields to store in DB.
