@@ -29,17 +29,28 @@ Done-
 
 2)Implemented camera button which clicks a photo and predicts bird with TF lite model. (<b>Arun</b>)
 3)Basic Layout for Listing birds(<b>Reshma</b>)
-
+4)Layout of app (Arslan, Maira)
+5)Familiarity with the android and installation of the app (Maira, Arslan)
+6)Designing of the app (Arslan)
+            a)Overall style of the app
+            b)Including colors, fonts and general look of the app)
+            c)Including all visual elements
+ 
+7)Understanding of GitHub (Maira, Arslan)
+            a)Push, Pull, Commit and Edit
+            b)Merge a pull request
 
 In-progress
 1)Have to make changes in Layout to make image and text horizontally aligned(<b>Arun</b>)
 2)To add splash screen(<b>Arun</b>)
-3)Add background images, Colors etc(<b>Reshma</b>)
+3)Add background images, Colors etc (Arslan, Reshma, Maira)
 
 Next
 1)Capture data of fields to store in DB.
 2)Fetch and retrieve data from DB when user is in
-
+3)Documentation
+4)Blog Post for next presentation
+5)Making Power point slides for our next presentation
 
 
 
