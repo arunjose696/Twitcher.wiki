@@ -30,13 +30,13 @@ Done-
 2)Implemented camera button which clicks a photo and predicts bird with TF lite model. (<b>Arun</b>)
 3)Basic Layout for Listing birds(<b>Reshma</b>)
 4)Layout of app (Arslan, Maira)
-5)Familiarity with the android and installation of the app (Maira, Arslan)
+5)Familiarity with the android and installation of the app (<b>Maira and Arslan</b>)
 6)Designing of the app (Arslan)
             a)Overall style of the app
             b)Including colors, fonts and general look of the app)
             c)Including all visual elements
  
-7)Understanding of GitHub (Maira, Arslan)
+7)Understanding of GitHub (Maira and Arslan)
             a)Push, Pull, Commit and Edit
             b)Merge a pull request
 
