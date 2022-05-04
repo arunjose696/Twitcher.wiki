@@ -16,3 +16,33 @@ Next Week Task
 -Back button for dummy pages
 -Layout for Add_bird page
 -Store data from any text input to file.
+
+
+Weekly report_(28/04/2022 - 04/05/2022)
+
+Done-
+1)Layout for Add a page ( Arun And Reshma)
+            a)Text Inputs for fields, Button for Date field
+            b)Toggle for additional options
+            c)Dropdown for category
+            d)Back , Home and camera buttons
+
+2)Implemented camera button which clicks a photo and predicts bird with TF lite model. (Arun)
+3)Basic Layout for Listing birds(Reshma)
+
+
+In-progress
+1)Have to make changes in Layout to make image and text horizontally aligned(Arun)
+2)To add splash screen(Arun)
+3)Add background images, Colors etc(Reshma)
+
+Next
+1)Capture data of fields to store in DB.
+2)Fetch and retrieve data from DB when user is in
+
+
+
+
+
+
+
