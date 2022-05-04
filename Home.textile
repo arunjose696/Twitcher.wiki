@@ -1,5 +1,5 @@
 
-Weekly report_(20/04/2022 - 27/04/2022)
+<h1>Weekly report_(20/04/2022 - 27/04/2022)</h1>
 
 Task Completed
 
@@ -18,23 +18,23 @@ Next Week Task
 -Store data from any text input to file.
 
 
-Weekly report_(28/04/2022 - 04/05/2022)
+<h1>Weekly report_(28/04/2022 - 04/05/2022)</h1>
 
 Done-
-1)Layout for Add a page ( Arun And Reshma)
+1)Layout for Add a page ( <b>Arun And Reshma</b>)
             a)Text Inputs for fields, Button for Date field
             b)Toggle for additional options
             c)Dropdown for category
             d)Back , Home and camera buttons
 
-2)Implemented camera button which clicks a photo and predicts bird with TF lite model. (Arun)
-3)Basic Layout for Listing birds(Reshma)
+2)Implemented camera button which clicks a photo and predicts bird with TF lite model. (<b>Arun</b>)
+3)Basic Layout for Listing birds(<b>Reshma</b>)
 
 
 In-progress
-1)Have to make changes in Layout to make image and text horizontally aligned(Arun)
-2)To add splash screen(Arun)
-3)Add background images, Colors etc(Reshma)
+1)Have to make changes in Layout to make image and text horizontally aligned(<b>Arun</b>)
+2)To add splash screen(<b>Arun</b>)
+3)Add background images, Colors etc(<b>Reshma</b>)
 
 Next
 1)Capture data of fields to store in DB.
