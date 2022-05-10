@@ -4,6 +4,9 @@
 
 **Team Presentation**
 
+![Logo](https://user-images.githubusercontent.com/104304610/167716925-faea6f08-ab3f-4ba2-87f3-109c0548af0c.png)
+
+
 
 Our team name is **Twitcher**
 Meaning of Twitcher is basically a birdwatcher whose main aim is to collect the sightings of 
@@ -22,6 +25,7 @@ We are a group of four persons from India and Pakistan who have a real desire to
 
 We specifically stated while rolling out the assignments that the creation of this application -IMPLEMENTATION - is not a one-man job. Because we are all fresh to this domain, it will take conscious and significant efforts from all four of us. Challenges have always been enjoyable for us, and we eagerly accepted them. This project is no exception. We're rolling up our sleeves.
 **How do we communicate with one another?**
+
 To participate in the development process, the team must remain cohesive, and we understand the 
 need of using numerous channels of communication to achieve a cohesive outcome.
 * GitHub Portals
@@ -29,12 +33,14 @@ need of using numerous channels of communication to achieve a cohesive outcome.
 * Whatsapp Group
 
 Decided our team members and project on which we four are going to work under the supervision of Theo Langer on zoom meeting. 
+
 Division of roles: We divided roles among us (Product owner, Product developer, Scrum Master & Customer). Division of tasks between group members according to their expertise: Activities divided into three major tasks and into many subtasks to keep the tracking of major ones.
 1. Blog post and data collection
 1. Software development and designing of application
 1. Operations and task tracking 
 
 **Challenges for Plan A which leads us to opt Plan B**
+
 No task is simple, particularly when it is your first. We are certainly concerned about what will be available in the event of a last-minute change in needs or an unanticipated setback during the creation of our App. So, what do we do in the event of a crisis?
 * Selection of team name: Every group member suggested different names for the team in which BirdE, Trackers, Falcon, Birdswatcher, Birdseye and Twitcher were included. 
 * We selected Twitcher because of its meaning and also majority of members voted for this name. Twitcher is basically a birdwatcher whose main aim is to collect the sightings of rare birds.
