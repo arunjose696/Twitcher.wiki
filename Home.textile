@@ -1,6 +1,79 @@
 
 <h1>Weekly report_(20/04/2022 - 27/04/2022)</h1>
 
+<b>Goals</b>
+1)Present the team presentation
+2)Blogpost on team presentation.
+3)Get an overview of git and github create a repo and add members
+4)Get an overview of android
+5)Come up with Logo
+6)Finalize Team name
+
+<b>Progress</b>
+1)Finalized on the name Twitcher (Arun , Maira, Reshma, Arsalan). 
+2)Blog post for first team presentation done(Maira)
+3)Overview of Android( Arun and Reshma learning android basics as we would be doing the programming side, As the topic is vast we have just covered at a surface level plan on expanding further along with time,)
+4)Overview of git(<u>Learning</u>Arun , Reshma, every one of us were new to version control so we learned git with help of tutorials we feel we have enough knowledge to start with version control and learn with the flow, 
+                  <u>Troubles</u>Maira and Arsalan found it difficult to comprehend and use git so they have to look into it with additional help.
+5)Designed multiple logos and finalized one voting in the team(Arun , Maira, Reshma, Arsalan)
+6)Designed a basic layout in paper which has to be implemented(Arun)
+
+
+<b>Plans for next week</b>
+1)Create a basic layout for the app pages.
+2)In add bird page add text fields, wiki link, buttons for date
+3)Create a toggle for additional options.
+4)In the team presentation professor asked if we were doing bird classification, have to look into this.
+5)Maira and Arsalan to look into github
+
+<b>Agenda for meeting with TA.</b>
+1)Discussed the basic layout with tutor got  clarified if the expectations were inline. We were told to complete the layout in android for the next week.
+
+
+<h1>Weekly report_(28/04/2022 - 04/05/2022)</h1>
+
+<b>Goals</b>
+
+1)Create a basic layout for the app pages.
+2)In add bird page add text fields, wiki link, buttons for date
+3)Create a toggle for additional options.
+4)In the team presentation professor asked if we were doing bird classification, have to look into this.
+
+<b>Progress</b>
+1)Created a dummy home page added two buttons(Reshma) - The button implemented was with vanila android template and we were not targetting visual appeal at this point would have to look into options to make the button interactive going forward.
+2)Implemented the buttons to go to 2 dummy pages while clicking them. (Arun) One Dummy page was intended to be for adding birds and other one for listing the birds.
+3)Implementing Layouts(Arun & Reshma) We implemented layouts for multiple text fields, date buttons, and a toggle for additional options. 
+4)Camera button and imageview(Arun) Implemented a camera button which would invoke the phones camera and take a photo and save it in the phone. 
+            <u>Learnings</u> -Learned how to access camera of android phone. Learned about the permission granting policies in android by which phones camera can be used.
+            <u>Troubles</u> - The camera in emulator in my laptop crashes the android studio when the camera is set to use laptop front cam. Tried out options available on github and stackoverflow
+5)Implemented toggle with a switch which lists additional options(Arun)
+6)Reading about tflite (Arun).  <u>Learnings</u> Discovered a pretrained tflite model in modelzoo which could do bird classification figuring out how to incoroprate it to app.
+7)Learning github basic commands - Maira,Arsalan
+8)Layout for the second page pushed to next week <u>Troubles</u> due to lack of time
+
+<b>Goals for next week</b>
+1)Complete layout for the second week
+2)Make the camera work with emulator or try out in different phone or machine.
+3)Classify the birds with TFlite model.
+4)Capture the data entered in the text fields and store in some variable on submit button
+
+<b>Agenda for meeting with TA.</b>
+1)Presented the progress with tutor. Tutor suggested using a different emulator to get the camera working. Explained the layout till date. Discusses about the possibility of introducing the image classification feature which the tutor was impressed with.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Task Completed
 
 -Team presentation
