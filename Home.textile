@@ -78,7 +78,7 @@
 1)Created Layout for the second page. <b>Reshma</b> <u>Learning</u> Initially used hard coded number of items discussed with the team and realised this wouldnt work when the list size is variable. Looked into recycler view for displaying multiple elements at once.                                       
                                                       <u>Trouble</u> Trouble fixing merge conflicts as different parts of code were changed by Arun
 2)The camera app debugged with logcat the camera works without issue when emulator replaced with phone. <b>Arun</b> Learned debugging the app in android studio and figured out tracing and debugging workflow of app/
-3)Wrote code to incorporate tflite classifier in app. <u>Learning</u> The friendly APIs like tflite has made it very easy for users to add deep learning capabilities to app.
+3)Wrote code to incorporate tflite classifier in app.<b>Arun</b> <u>Learning</u> The friendly APIs like tflite has made it very easy for users to add deep learning capabilities to app.
                                                       <u>Trouble</u> The tflite model was incorrectly predicting all photos to same class this was a trouble but finally it was figured out the issue was caused as the results of tflite model were not sorted before taking the best class. and so the issue was solved <u>Learning</u>.
 4)Captured the text fields and images to in memory variable. <b>Arun</b> - Created a class for birds to store all data in a single object so the data about one bird could be organized.
 5)Got started with Readme file. <b> Arsalan</b>
@@ -98,15 +98,15 @@
 
 <b>Goals</b>
 1)Implement the suggestion from tutor for bird layout.
-2)Store and retrive images and data to a firebase database and cloud storage.
+2)Store and retrieve images and data to a firebase database and cloud storage.
 3)Make progress with the blogpost like user story diagram and class diagrams.
 4)Add background image and work on UI.
 
 <b>Progress</b>
-1)Implemented a class called birdRepository <b>Arun</b> which would handle storage and retrieval of all birds. <u>Learnings</u>- Creating projects in firebase adding and managing collections in Firebase. Storing images in GCS buckets and apis to retrive images.
+1)Implemented a class called birdRepository <b>Arun</b> which would handle storage and retrieval of all birds. <u>Learnings</u>- Creating projects in firebase adding and managing collections in Firebase. Storing images in GCS buckets and apis to retrieve images.
 <u>Trouble</u> Was facing issues initially with connecting app to database but with tutorials and solutions in stackoverflow was able to fix this and go forward.
 2)Utilized FoldingCell option to implement tutors suggestion <b>Reshma</b>. <u>Trouble</u>- Merging the changes to the master branch as the changed branch was having conflicts. Also got null pointer errors as the structure of the bird was changed got this fixed discussing in the team
-3)Added a background image to app and adjusted opacity and colour of fields in  the for a usable UI. The image was from unsplash website from sebastain staines. The image was a free for use image with open liscence.
+3)Added a background image to app and adjusted opacity and colour of fields in  the for a usable UI. The image was from unsplash website from sebastain staines. The image was a free for use image with open license.
 4)Installed the app with  apk file shared by the team members to write readme<b>Arsalan</b>
 5)Working on the blogpost.<b>Myra</b>
 6)Added a splash screen for the app on launch- <u>Trouble</u> Multiple apps were getting installed due to issues with manifest file fixed this to solve the issue.
