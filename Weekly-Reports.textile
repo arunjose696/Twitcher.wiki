@@ -15,7 +15,7 @@
 3)Overview of Android( <b>Arun</b> and <b>Reshma</b> learning android basics as we would be doing the programming side, As the topic is vast we have just covered at a surface level plan on expanding further along with time,)
 4)Overview of git  every one of us were new to version control <u>Learning</u><b>Arun</b> , <b>Reshma</b>, so we learned git with help of tutorials we feel we have enough knowledge to start with version control and learn with the flow, 
                   <u>Troubles</u><b>Maira</b> and <b>Arsalan</b> found it difficult to comprehend and use git so they have to look into it with additional help.
-5)Designed multiple logos and finalized one voting in the team(<b>Arun</b> , <b>Maira</b>, <b>Reshma</b>, <b>Arsalan</b>)
+5)Designed multiple logos and finalized one by voting in the team(<b>Arun</b> , <b>Maira</b>, <b>Reshma</b>, <b>Arsalan</b>)
 6)Designed a basic layout in paper which has to be implemented(<b>Arun</b>)
 
 
