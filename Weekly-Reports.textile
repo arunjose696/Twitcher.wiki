@@ -108,7 +108,7 @@
 2)Utilized FoldingCell option to implement tutors suggestion <b>Reshma</b>. <u>Trouble</u>- Merging the changes to the master branch as the changed branch was having conflicts. Also got null pointer errors as the structure of the bird was changed got this fixed discussing in the team
 3)Added a background image to app and adjusted opacity and colour of fields in  the for a usable UI. The image was from unsplash website from sebastain staines. The image was a free for use image with open license.
 4)Installed the app with  apk file shared by the team members to write readme<b>Arsalan</b>
-5)Working on the blogpost.<b>Myra</b>
+5)Working on the blogpost.<b>Maira</b>
 6)Added a splash screen for the app on launch- <u>Trouble</u> Multiple apps were getting installed due to issues with manifest file fixed this to solve the issue.
 
 
