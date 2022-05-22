@@ -1,0 +1,1 @@
+[Weekly Reports All weeks](https://github.com/arunjose696/Twitcher/wiki/Weekly-Reports)
