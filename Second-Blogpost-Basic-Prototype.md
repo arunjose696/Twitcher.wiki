@@ -17,5 +17,17 @@ Many needs were misunderstood during our early encounters. Because every misinte
 We had a different idea about how to manage a database at initially. We had considered keeping the observations in a central location. However, we discussed this with the customer and came to the conclusion that data should be stored locally on the host device.
 
 Based on his unique preferences, the customer wished to freely assign categories and group observations. This was only clarified in our second encounter with him, when we anticipated the Observation Categories would coincide with the bird's base qualities.
+
 Another issue was determining the position of the bird's citation. We assumed the Customer required the entry to be done using the device GPS, however he really desired a manual entry of the citation location. Nonetheless, it is an area where we intend to improve after the Basic Prototype is out.
+
 The User Stories from our Customer's perspective, which are mentioned below, took a lot of deliberation:
+
+![image](https://user-images.githubusercontent.com/104303875/169715595-4c61217f-4bed-4d72-85f7-d1fb69b5dbfc.png)
+![image](https://user-images.githubusercontent.com/104303875/169715556-b0d2defb-95e6-4cbb-b566-9f81deeff2a7.png)
+![image](https://user-images.githubusercontent.com/104303875/169715562-077acc16-42ef-4bf8-b352-9f29b5c7b977.png)
+
+# Activity Diagram:
+
+![image](https://user-images.githubusercontent.com/104303875/169715659-c0cf53fd-8e99-4f7a-8afc-1419dc31b76f.png)
+
+
