@@ -26,8 +26,26 @@ The User Stories from our Customer's perspective, which are mentioned below, too
 ![image](https://user-images.githubusercontent.com/104303875/169715556-b0d2defb-95e6-4cbb-b566-9f81deeff2a7.png)
 ![image](https://user-images.githubusercontent.com/104303875/169715562-077acc16-42ef-4bf8-b352-9f29b5c7b977.png)
 
+# Class Diagram
+
+
+
 # Activity Diagram:
 
 ![image](https://user-images.githubusercontent.com/104303875/169715659-c0cf53fd-8e99-4f7a-8afc-1419dc31b76f.png)
+
+# Here is the initial Twitcher Bird Tracking App prototype
+
+The User Stories from our Customer's perspective, which are mentioned below, took a lot of deliberation:
+
+![Twitcher App picture 1](https://user-images.githubusercontent.com/104304610/169716361-121e7a75-b5e4-4708-8a5b-4a78c5cdcb4c.jpeg)
+![Twitcher App picture 2](https://user-images.githubusercontent.com/104304610/169716366-9b570552-1f27-4886-aed3-81d27e1ad705.jpeg)
+![Twitcher App picture 3](https://user-images.githubusercontent.com/104304610/169716370-79ef3093-853e-4b3b-99a0-028e2c2b5cc7.jpeg)
+![Twitcher App picture 4](https://user-images.githubusercontent.com/104304610/169716392-a5fe11c9-95a3-427a-a949-331ad8928e42.jpeg)
+![Twitcher App picture 5](https://user-images.githubusercontent.com/104304610/169716404-64ac4930-db43-449a-afdd-112e13752447.jpeg)
+
+That concludes our discussion for now. Goodbye until next time!
+
+Team **Twitcher**
 
 
