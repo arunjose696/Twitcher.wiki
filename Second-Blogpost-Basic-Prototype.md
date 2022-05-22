@@ -28,11 +28,15 @@ The User Stories from our Customer's perspective, which are mentioned below, too
 
 # Class Diagram
 
-
+![CD 1](https://user-images.githubusercontent.com/104303875/169717278-432be3f5-517a-45e0-b990-92f95bdcbada.PNG)
+![CD 2](https://user-images.githubusercontent.com/104303875/169717293-74bb23cb-54ac-41a3-ba37-1feb8d68d733.PNG)
+![CD 3](https://user-images.githubusercontent.com/104303875/169717305-1e32141f-a855-460e-b521-e80c0b15765c.PNG)
 
 # Activity Diagram:
 
 ![image](https://user-images.githubusercontent.com/104303875/169715659-c0cf53fd-8e99-4f7a-8afc-1419dc31b76f.png)
+
+When a user navigates to "Found a bird," the first step in front of him or her is to select the camera button and click the image of the bird from the possibilities that have already been displayed. Then he or she will be acquired to enter the bird's spotted date and time. The user will have extra options in this platform, such as a wiki link for the bird and the ability to choose any category from the three categories area. After you've completed everything up to that point, the user will see all of the information they have entered. After that, the user can add notes for the bird citation. The entire information/data will be saved in a database that may be easily retrieved.
 
 # Here is the initial Twitcher Bird Tracking App prototype
 
