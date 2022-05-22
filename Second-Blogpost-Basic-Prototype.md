@@ -42,11 +42,7 @@ When a user navigates to "Found a bird," the first step in front of him or her i
 
 The User Stories from our Customer's perspective, which are mentioned below, took a lot of deliberation:
 
-![Twitcher App picture 1](https://user-images.githubusercontent.com/104304610/169716361-121e7a75-b5e4-4708-8a5b-4a78c5cdcb4c.jpeg)
-![Twitcher App picture 2](https://user-images.githubusercontent.com/104304610/169716366-9b570552-1f27-4886-aed3-81d27e1ad705.jpeg)
-![Twitcher App picture 3](https://user-images.githubusercontent.com/104304610/169716370-79ef3093-853e-4b3b-99a0-028e2c2b5cc7.jpeg)
-![Twitcher App picture 4](https://user-images.githubusercontent.com/104304610/169716392-a5fe11c9-95a3-427a-a949-331ad8928e42.jpeg)
-![Twitcher App picture 5](https://user-images.githubusercontent.com/104304610/169716404-64ac4930-db43-449a-afdd-112e13752447.jpeg)
+![image](https://user-images.githubusercontent.com/40291569/169718279-8365a487-10f4-471a-879d-3bcd26206285.png)
 
 That concludes our discussion for now. Goodbye until next time!
 
