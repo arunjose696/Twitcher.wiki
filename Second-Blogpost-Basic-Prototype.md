@@ -28,9 +28,8 @@ The User Stories from our Customer's perspective, which are mentioned below, too
 
 # Class Diagram
 
-![CD 1](https://user-images.githubusercontent.com/104303875/169717278-432be3f5-517a-45e0-b990-92f95bdcbada.PNG)
-![CD 2](https://user-images.githubusercontent.com/104303875/169717293-74bb23cb-54ac-41a3-ba37-1feb8d68d733.PNG)
-![CD 3](https://user-images.githubusercontent.com/104303875/169717305-1e32141f-a855-460e-b521-e80c0b15765c.PNG)
+<img width="544" alt="image" src="https://user-images.githubusercontent.com/40291569/169719058-a8ac0b5e-fe91-48e7-9cb4-cfd84e8925ef.png">
+
 
 # Activity Diagram:
 
