@@ -1,0 +1,21 @@
+# Basic Prototype
+
+# What method did we use to collect the customer's requirements?
+
+We met with our customer on a weekly basis and gathered specifications for our application. These meetings took place every Thursday from 9:00 a.m. to 11:00 a.m. We asked him about the prerequisites to learn more about his expectations for the app. This helped us understand the system's specifications and priorities. Our team brainstormed about the inputs and came up with extra critical features on top of the customer requirements.
+
+# How did we assess the customer's needs?
+We were well aware that a building's foundation is crucial to its stability. The development of an application, or any project for that matter, begins with a clear understanding of the needs and expectations of the customer for whom it is being built. We spent over a week analyzing the needs and categorizing them into Essential and Nice to have features. We are confident that taking so long will help us minimize reworks in the later stages of our project.
+
+Essential features are those that the customer specifically requests. Meeting these requirements is essentially the same as developing the full software.
+
+Nice to have features, The Customer does not expressly list any features. However, including them gives the application additional freedom. As a result, we strongly recommended that the Customer add these as requirements.
+
+# How did we figure out that our assumptions were incorrect? How did we correct them, then?
+Many needs were misunderstood during our early encounters. Because every misinterpretation aids in the formation of clearer final inferences, our initial assumptions (however flawed) became our solid guidelines.
+
+We had a different idea about how to manage a database at initially. We had considered keeping the observations in a central location. However, we discussed this with the customer and came to the conclusion that data should be stored locally on the host device.
+
+Based on his unique preferences, the customer wished to freely assign categories and group observations. This was only clarified in our second encounter with him, when we anticipated the Observation Categories would coincide with the bird's base qualities.
+Another issue was determining the position of the bird's citation. We assumed the Customer required the entry to be done using the device GPS, however he really desired a manual entry of the citation location. Nonetheless, it is an area where we intend to improve after the Basic Prototype is out.
+The User Stories from our Customer's perspective, which are mentioned below, took a lot of deliberation:
