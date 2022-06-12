@@ -28,6 +28,11 @@ After determining the context of usage, the following step was to come up with a
 * A clickable Wiki link has been added to the application, allowing users to get all of the information from Wikipedia about a certain bird by just clicking on the wiki link from the application.
 * Wiki link populates the right wiki page for the bird.
 * Another new feature is that the user can search for the name of a bird from his previously searched bird list by going to the application's viewed bird list.
+We know that when our consumers need to search any bird from their previously searched or watched list of birds, they will have a lot of issues. This circumstance is depicted in the diagram below, which is why we attempted to answer our users' difficulty by providing the ability to search for the names of birds they want to look up again.
+
+![Search Bar 1](https://user-images.githubusercontent.com/104304610/173243629-571113a7-e812-4244-97e3-079e77897e75.jpeg)
+
+![Search Bar 2](https://user-images.githubusercontent.com/104304610/173243639-be40c5fe-6968-48b2-aedc-3dc836e99b9d.jpeg)
 
 # Application Screenshots
 
