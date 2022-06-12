@@ -36,7 +36,8 @@ As shown in the images below, finding this man in this crowd would be difficult,
 
 A few screenshots from our Advanced Prototype are shown below.
 
-![Twitcher App picture 1](https://user-images.githubusercontent.com/104303875/173231844-e9cc00bf-27d5-4ea6-883b-70671d3b2cb6.jpeg)
+![image](https://user-images.githubusercontent.com/104303875/173245485-bd3d7b1b-d9d9-45e8-be2c-1b9336600aa6.png)
+
 ![Twitcher App picture 2](https://user-images.githubusercontent.com/104303875/173231846-61da633d-5afd-4590-a9cb-a03b08a01c39.jpeg)
 ![Twitcher App picture 3](https://user-images.githubusercontent.com/104303875/173231859-387a8f7d-da24-45be-9e12-15942bb6ed10.jpeg)
 ![Twitcher App picture 4](https://user-images.githubusercontent.com/104303875/173231868-b8360640-20c6-4826-b0b9-41c10ff91461.jpeg)
