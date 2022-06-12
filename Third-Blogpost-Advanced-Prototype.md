@@ -30,7 +30,7 @@ A few screenshots from our Advanced Prototype are shown below.
 ![Twitcher App picture 6](https://user-images.githubusercontent.com/104303875/173231888-43da994a-b15a-4c4d-99e0-ffea9242b360.jpeg)
 ![Twitcher App picture 7](https://user-images.githubusercontent.com/104303875/173231892-d446da9f-127d-495a-85dc-3fe17e64bd5e.jpeg)
 
-In coming weeks, our final application will be launched.
+In coming weeks, our final application will be launched. Goodbye until next time
 
 **Team - Twitcher**
 
