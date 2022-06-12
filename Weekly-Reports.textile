@@ -150,11 +150,16 @@ Could not meet with the TA
 # Update Activity Diagram
 # Update Readme
 
+<b>Agenda for meeting with TA.</b>
+Discussed Class diagram, activity diagram and User stories with TA
 
 <b>Goals for next week</b>
 # Prepare PPT for Beta Prototype and final Presentation.
 # Blog post on Beta Prototype and final Presentation.
 # Checking of all workable features of application
+
+<b>Agenda for meeting with TA.</b>
+Could not meet with the TA
 
 
 
