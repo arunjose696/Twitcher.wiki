@@ -18,10 +18,6 @@ We are doing our best to follow the criteria, however there are some stumbling b
 
 ![image](https://user-images.githubusercontent.com/104304610/173230890-3b72c12f-24fa-4889-94ef-fb85c8d60db5.png)
 
-# Design Solution
-
-After determining the context of usage, the following step was to come up with a reasonable design solution for our application. We made it a point to keep the design as minimal as possible. The customer was shown the design and given the opportunity to provide feedback.
-
 # Added Features
 
 * We developed a customizable category option for our clients' convenience, allowing them to write the category of their bird according to their preferences and keep information in their diaries.
