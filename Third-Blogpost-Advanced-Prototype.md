@@ -5,7 +5,7 @@ The following sections make up this blog entry:
 * Code Review Cycle
 * Code Review Status
 * Design Solution
-* Added Requirements (AR)
+* Added Features
 * Application Screenshots
 
 # Code Review Cycle
@@ -17,6 +17,12 @@ Enforcing coding norms was (and continues to be) a difficult endeavor. As develo
 We are doing our best to follow the criteria, however there are some stumbling blocks that we are confident will be resolved during the course of the project. The following is the current status of code reviews:
 
 ![image](https://user-images.githubusercontent.com/104304610/173230890-3b72c12f-24fa-4889-94ef-fb85c8d60db5.png)
+
+# Added Features
+
+* We developed a customizable category option for our clients' convenience, allowing them to write the category of their bird according to their preferences and keep information in their diaries.
+* A clickable Wiki link has been added to the application, allowing users to get all of the information from Wikipedia about a certain bird by just clicking on the wiki link from the application.
+* Another new feature is that the user can search for the name of a bird from his previously searched bird list by going to the application's viewed bird list.
 
 # Application Screenshots
 
