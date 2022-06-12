@@ -18,6 +18,11 @@ We are doing our best to follow the criteria, however there are some stumbling b
 
 ![image](https://user-images.githubusercontent.com/104304610/173230890-3b72c12f-24fa-4889-94ef-fb85c8d60db5.png)
 
+# Activity Diagram
+
+![image](https://user-images.githubusercontent.com/104304610/173248021-ffce86c4-f053-4583-8d7f-018c58870f00.png)
+
+
 # Added Features
 
 * We developed a customizable category option for our clients' convenience, allowing them to write the category of their bird according to their preferences and keep information in their diaries.
