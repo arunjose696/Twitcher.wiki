@@ -140,6 +140,9 @@ Could not meet with the TA
 # Blog Post on Advance Prototype.
 # Slight changes in category section.
 
+<b>Agenda for meeting with TA.</b>
+Discussed Class diagram, activity diagram and User stories with TA
+
 <h1>Weekly report_(26/05/2022 - 12/06/2022)</h1>
 
 <b>Goals</b>
@@ -150,8 +153,6 @@ Could not meet with the TA
 # Update Activity Diagram
 # Update Readme
 
-<b>Agenda for meeting with TA.</b>
-Discussed Class diagram, activity diagram and User stories with TA
 
 <b>Goals for next week</b>
 # Prepare PPT for Beta Prototype and final Presentation.
