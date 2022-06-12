@@ -31,9 +31,10 @@ After determining the context of usage, the following step was to come up with a
 
 We know that when our consumers need to search any bird from their previously searched or watched list of birds, they will have a lot of issues. This circumstance is depicted in the diagram below, which is why we attempted to answer our users' difficulty by providing the ability to search for the names of birds they want to look up again.
 
-![Search Bar 1](https://user-images.githubusercontent.com/104304610/173243629-571113a7-e812-4244-97e3-079e77897e75.jpeg)
+As shown in the images below, finding this man in this crowd would be difficult, but if we have the option of searching his name (Waldo) from the list, we can find him quickly. This was the same problem that our users would face if we did not provide them with the search bar option; they would have to find the name of the bird from the list, just as we would need to find Waldo from the crowd.
 
-![Search Bar 2](https://user-images.githubusercontent.com/104304610/173243639-be40c5fe-6968-48b2-aedc-3dc836e99b9d.jpeg)
+![Search Bar 1](https://user-images.githubusercontent.com/104304610/173244283-faf09c44-9d1b-4765-a593-fe0a5d870e91.jpeg)
+![Search Bar](https://user-images.githubusercontent.com/104304610/173244307-1d72d1da-f150-478f-9747-eaaa9a2a440b.jpeg)
 
 # Application Screenshots
 
