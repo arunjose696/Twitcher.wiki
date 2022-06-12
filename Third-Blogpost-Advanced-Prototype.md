@@ -36,7 +36,7 @@ As shown in the images below, finding this man in this crowd would be difficult,
 
 A few screenshots from our Advanced Prototype are shown below.
 
-![Twitcher App 1](https://user-images.githubusercontent.com/104303875/173247431-cd4fcdc7-bc7d-4cc4-86cf-6fb19e227aeb.jpeg)
+![Twitcher App 1](https://user-images.githubusercontent.com/104303875/173247431-cd4fcdc7-bc7d-4cc4-86cf-6fb19e227aeb.jpeg)width=50% height=50%>
 
 
 In coming weeks, our final application will be launched. Goodbye until next time
