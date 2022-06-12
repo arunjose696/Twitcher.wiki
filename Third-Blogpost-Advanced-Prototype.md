@@ -7,3 +7,6 @@ The following sections make up this blog entry:
 * Design Solution
 * Added Requirements (AR)
 * Application Screenshots
+
+# Code Review Cycle
+Enforcing coding norms was (and continues to be) a difficult endeavor. As developers, we aim to code in accordance with the guidelines and complete a thorough Self Review before committing. This piece of code is then sent for Peer Review, where one of our peers attempts to review it manually and make suggestions for improvements. After that, a group QA review is conducted prior to the delivery of milestones. This final assessment will assist us in identifying code that does not follow the coding principles as revealed by the Self and Peer Reviews.
