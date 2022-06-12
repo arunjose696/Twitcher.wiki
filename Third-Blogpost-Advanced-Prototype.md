@@ -6,10 +6,11 @@ Any milestone is one less than the final one, or at the very least one closer to
 
 The following sections make up this blog entry:
 * Motivation
+* Additional Features
+* Challenges and Learnings
 * Code Review Cycle
 * Code Review Status
-* Design Solution
-* Added Features
+* Activity Diagram
 * Application Screenshots
 
 
