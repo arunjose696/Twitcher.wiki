@@ -152,8 +152,10 @@ Could not meet with the TA
 
 
 <b>Goals for next week</b>
-Prepare PPT for Beta Prototype and final Presentation
-Blog post on Beta Prototype and final Presentation
+# Prepare PPT for Beta Prototype and final Presentation.
+# Blog post on Beta Prototype and final Presentation.
+# Checking of all workable features of application
+
 
 
 
