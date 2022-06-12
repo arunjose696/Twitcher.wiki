@@ -37,6 +37,8 @@ As shown in the images below, finding this man in this crowd would be difficult,
 A few screenshots from our Advanced Prototype are shown below.
 
 ![image](https://user-images.githubusercontent.com/104303875/173247763-7cc9fa35-7056-48be-b202-bda15ee5fcca.png)
+![image](https://user-images.githubusercontent.com/104303875/173247857-195d6132-c835-4e36-9281-c9bdd57fc8cd.png)
+
 
 
 
