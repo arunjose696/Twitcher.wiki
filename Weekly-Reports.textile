@@ -140,6 +140,14 @@ Could not meet with the TA
 # Blog Post on Advance Prototype.
 # Slight changes in category section.
 
+<b>Progress</b>
+Created Class Diagram <b>Reshma</b>
+Draw Activity Diagram <b>Arslan</b>
+Draw User Stories <b>Arslan</b>
+Coding of new features in the application <b>Arun</b>
+Blog Post on Basic Prototype <b>Maira</b>
+Presentation PPts (<b>Maira</b> and <b>Arslan</b>
+
 <b>Agenda for meeting with TA.</b>
 Discussed Class diagram, activity diagram and User stories with TA
 
@@ -153,6 +161,14 @@ Discussed Class diagram, activity diagram and User stories with TA
 # Update Activity Diagram
 # Update Readme
 
+<b>Progress</b>
+Update Class Diagram <b>Reshma</b>
+Finalize Readme <b>Arslan</b>
+Clickable Wiki Link <b>Arun</b>
+Searchbar <b>Arun</b>
+Advance Prototype Blog post <b>Maira</b>
+Presentation PPTs <b>arslan</b>
+Customizable Category section <b>Reshma</b>
 
 <b>Goals for next week</b>
 # Prepare PPT for Beta Prototype and final Presentation.
