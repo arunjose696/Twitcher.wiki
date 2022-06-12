@@ -16,3 +16,7 @@ Enforcing coding norms was (and continues to be) a difficult endeavor. As develo
  # Code Review Status
 We are doing our best to follow the criteria, however there are some stumbling blocks that we are confident will be resolved during the course of the project. The following is the current status of code reviews:
 
+![image](https://user-images.githubusercontent.com/104304610/173230890-3b72c12f-24fa-4889-94ef-fb85c8d60db5.png)
+
+
+
