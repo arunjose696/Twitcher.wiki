@@ -80,7 +80,7 @@ We are doing our best to follow the criteria, however there are some stumbling b
 
 A few screenshots from our Advanced Prototype are shown below.
 
-![image](https://user-images.githubusercontent.com/104303875/173247763-7cc9fa35-7056-48be-b202-bda15ee5fcca.png)
+![image](https://user-images.githubusercontent.com/104304610/173252385-32dd6d79-0292-46d1-82ef-2c9ac2a27bad.png)
 ![image](https://user-images.githubusercontent.com/104303875/173247857-195d6132-c835-4e36-9281-c9bdd57fc8cd.png)
 
 
