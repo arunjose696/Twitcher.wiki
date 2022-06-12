@@ -12,3 +12,7 @@ The following sections make up this blog entry:
 Enforcing coding norms was (and continues to be) a difficult endeavor. As developers, we aim to code in accordance with the guidelines and complete a thorough Self Review before committing. This piece of code is then sent for Peer Review, where one of our peers attempts to review it manually and make suggestions for improvements. After that, a group QA review is conducted prior to the delivery of milestones. This final assessment will assist us in identifying code that does not follow the coding principles as revealed by the Self and Peer Reviews.
 
 ![image](https://user-images.githubusercontent.com/104303875/173229931-743576d5-3603-4159-b951-cb20a9678775.png)
+
+ # Code Review Status
+We are doing our best to follow the criteria, however there are some stumbling blocks that we are confident will be resolved during the course of the project. The following is the current status of code reviews:
+
