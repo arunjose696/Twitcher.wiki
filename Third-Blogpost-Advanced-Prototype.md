@@ -36,14 +36,8 @@ As shown in the images below, finding this man in this crowd would be difficult,
 
 A few screenshots from our Advanced Prototype are shown below.
 
-![image](https://user-images.githubusercontent.com/104303875/173245485-bd3d7b1b-d9d9-45e8-be2c-1b9336600aa6.png)
+![Twitcher App 1](https://user-images.githubusercontent.com/104303875/173247431-cd4fcdc7-bc7d-4cc4-86cf-6fb19e227aeb.jpeg)
 
-![Twitcher App picture 2](https://user-images.githubusercontent.com/104303875/173231846-61da633d-5afd-4590-a9cb-a03b08a01c39.jpeg)
-![Twitcher App picture 3](https://user-images.githubusercontent.com/104303875/173231859-387a8f7d-da24-45be-9e12-15942bb6ed10.jpeg)
-![Twitcher App picture 4](https://user-images.githubusercontent.com/104303875/173231868-b8360640-20c6-4826-b0b9-41c10ff91461.jpeg)
-![Twitcher App picture 5](https://user-images.githubusercontent.com/104303875/173231874-bfb9d78d-2f58-4004-b5f8-b625ca56f9ab.jpeg)
-![Twitcher App picture 6](https://user-images.githubusercontent.com/104303875/173231888-43da994a-b15a-4c4d-99e0-ffea9242b360.jpeg)
-![Twitcher App picture 7](https://user-images.githubusercontent.com/104303875/173231892-d446da9f-127d-495a-85dc-3fe17e64bd5e.jpeg)
 
 In coming weeks, our final application will be launched. Goodbye until next time
 
