@@ -20,10 +20,10 @@ We are doing our best to follow the criteria, however there are some stumbling b
 
 # Added Features
 
-* We developed a customizable category option for our clients' convenience, allowing them to write the category of their bird according to their preferences and keep information in their diaries.
-* A clickable Wiki link has been added to the application, allowing users to get all of the information from Wikipedia about a certain bird by just clicking on the wiki link from the application.
+**We developed a customizable category option for our clients' convenience, allowing them to write the category of their bird according to their preferences and keep information in their diaries.**
+**A clickable Wiki link has been added to the application, allowing users to get all of the information from Wikipedia about a certain bird by just clicking on the wiki link from the application.**
 **Wiki link populates the right wiki page for the bird.**
-* Another new feature is that the user can search for the name of a bird from his previously searched bird list by going to the application's viewed bird list.
+**Another new feature is that the user can search for the name of a bird from his previously searched bird list by going to the application's viewed bird list.**
 
 # Application Screenshots
 
