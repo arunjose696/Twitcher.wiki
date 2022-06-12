@@ -123,8 +123,24 @@
 Could not meet with the TA
 
 
+<h1>Weekly report_(19/05/2022 - 25/2022)</h1>
+
+<b>Goals</b>
+# Team Presentation
+# Blog Post on team presentation
+# search bar. , learnings using filters in android, using tostring methods
+# making wiki link clickable. 
+# Activity Diagram
 
 
+<h1>Weekly report_(26/05/2022 - 12/06/2022)</h1>
+
+<b>Goals</b>
+# Team Presentation
+# Blog Post on team presentation
+# correcting wiki  link to the right values
+# making changes in the folding cell Adapter to make wiki link clickable
+# Update Activity Diagram
 
 
 
