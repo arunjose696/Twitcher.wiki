@@ -39,7 +39,7 @@ We know that when our consumers need to search any bird from their previously se
 # Challenges and Learnings
  <img   align="right" width="250" height="250" src="https://user-images.githubusercontent.com/40291569/173249257-a1a9b5a2-3b8b-42bb-99d6-c716b78b0357.png" />
 
-The features looked simple in the functionality but we could realize there were a lot of intricate issues on how the code was structured. Implementing a feature to make the wiki link clickable was difficult as by design of the app as per clients requirement we used a folding cell in the app which would close when clicked but this would create a future conflict with the app and we tried out multiple options but all of them meant we  would need to change the app drastically to make links clickable. And we would need to edit the adapter class of foldable cell to not fold when clicking on certain region
+The features looked simple in the functionality but we could realize there were a lot of intricate issues on how the code was structured. Implementing a feature to make the wiki link clickable was difficult as by design of the app. As per clients requirement we used a folding cell in the app which would close when clicked but this would create a future conflict with the app and we tried out multiple options but all of them meant we  would need to change the app drastically to make links clickable. And we would need to edit the adapter class of foldable cell to not fold when clicking on certain region
 
 
 <img  align="left"  width="200" height="200" src="https://user-images.githubusercontent.com/40291569/173249423-48b90aa4-6a14-4160-ab08-e99061581091.png" /> 
