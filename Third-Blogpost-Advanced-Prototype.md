@@ -68,6 +68,10 @@ We are doing our best to follow the criteria, however there are some stumbling b
 
 ![image](https://user-images.githubusercontent.com/104304610/173230890-3b72c12f-24fa-4889-94ef-fb85c8d60db5.png)
 
+# Activity Diagram
+
+![WhatsApp Image 2022-06-12 at 10 52 38 AM](https://user-images.githubusercontent.com/104303875/173250837-c70c26c5-59f9-40a8-bc78-ecf76e998f5a.jpeg)
+
 
 
 
