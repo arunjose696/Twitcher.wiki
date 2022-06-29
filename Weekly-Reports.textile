@@ -178,7 +178,54 @@ Customizable Category section <b>Reshma</b>
 <b>Agenda for meeting with TA.</b>
 Could not meet with the TA
 
+<h1>Weekly report_(19/05/2022 - 25/05/2022)</h1>
 
+<b>Goals</b>
+# Team Presentation
+# Blog Post on team presentation
+# search bar. , learnings using filters in android, using tostring methods
+# making wiki link clickable. 
+# Activity Diagram
+
+
+<b>Goals for next week</b>
+# Prepare PPT for Advance Prototype.
+# Complete readme.
+# Update Activity Diagram.
+# Blog Post on Advance Prototype.
+# Slight changes in category section.
+
+<b>Progress</b>
+Created Class Diagram <b>Reshma</b>
+Draw Activity Diagram <b>Arslan</b>
+Draw User Stories <b>Arslan</b>
+Coding of new features in the application <b>Arun</b>
+Blog Post on Basic Prototype <b>Maira</b>
+Presentation PPts (<b>Maira</b> and <b>Arslan</b>
+
+<b>Agenda for meeting with TA.</b>
+Discussed Class diagram, activity diagram and User stories with TA
+
+<h1>Weekly report_(13/06/2022 – 19/06/2022)</h1>
+
+<b>Goals</b>
+# Make the layout for the IOC Bird list activity
+# Implementation of the list view required to display the IOC bird list
+# Create the activity for IOC bird list
+# Update Readme.md with the advanced prototype features
+
+<b>Progress</b>
+Created new activity and layout for the new page with list view for displaying IOC bird list. <b>Reshma</b>
+Gathered information on the world bird IOC list. Obatined the xml file containing all the details of the bird species which could be invoked in the IOC activity. <b>Arun</b>
+Got started with the update of Readme file. <b>arslan</b> and <b>Maira</b>
+
+<b>Goals for next week</b>
+# Implement the export data functionality from the final requirement sheet.
+# Start with the filter implementatioon using date.
+# Implement user settings to delete the data from the databse.
+
+<b>Agenda for meeting with TA.</b>
+The update made till date was presented to the tutor. Obtained final set of the requirements for the final presentation. Clarifications on the new features as what exactly needs to be implemented.
 
 
 
