@@ -199,5 +199,25 @@ Could not meet with the TA
 <b>Agenda for meeting with TA.</b>
 The update made till date was presented to the tutor. Obtained final set of the requirements for the final presentation. Clarifications on the new features as what exactly needs to be implemented.
 
+<h1>Weekly report_(20/06/2022 – 26/06/2022)</h1>
 
+<b>Goals</b>
+# Implementation of the feature for export data functionality.
+# Implementation of the date filter feature
+# Implementation of user settings feature.
+# Update Readme.md with the advanced prototype features
+
+<b>Progress</b>
+# Implemenation of export data feature to extract all the birds data saved in the database along with images in the excel sheet. <b>Arun</b>
+# In the list of birds activity, implementation of date filter functionality to list only the birds in particular range. <b>Arun</b>
+# Created a clickable link for the login of admin users in the main activity. Also created new activity for login page which on successful login redirects to List of birds page. <b>Reshma</b>
+# Update of Readme file. <b>Arslan</b> and <b>Maira</b>
+
+<b>Goals for next week</b>
+# Implement navigational drawer for accomodating the export, filter and delete option.
+# Conditional viewing of the delete option.
+# Implement the logic to view the list of IOC birds.
+
+<b>Agenda for meeting with TA.</b>
+Could not meet TA. However few clarifications were required for the user settings feature and the location tracking. It was communicated via email and had discussion about it.
 
