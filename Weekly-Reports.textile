@@ -215,9 +215,9 @@ Discussed Class diagram, activity diagram and User stories with TA
 # Update Readme.md with the advanced prototype features
 
 <b>Progress</b>
-Created new activity and layout for the new page with list view for displaying IOC bird list. <b>Reshma</b>
-Gathered information on the world bird IOC list. Obatined the xml file containing all the details of the bird species which could be invoked in the IOC activity. <b>Arun</b>
-Got started with the update of Readme file. <b>arslan</b> and <b>Maira</b>
+# Created new activity and layout for the new page with list view for displaying IOC bird list. <b>Reshma</b>
+# Gathered information on the world bird IOC list. Obatined the xml file containing all the details of the bird species which could be invoked in the IOC activity. <b>Arun</b>
+# Got started with the update of Readme file. <b>arslan</b> and <b>Maira</b>
 
 <b>Goals for next week</b>
 # Implement the export data functionality from the final requirement sheet.
