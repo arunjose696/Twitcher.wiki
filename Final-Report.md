@@ -41,6 +41,12 @@ The main technological obstacles we encountered while creating our application a
 
 We first struggled with understanding how to push, commit, and pull because we were absolutely new to GitHub. Both editing the blogs and the reports was difficult and annoying. Over time, things improved, but the early difficulty is still important to note.
 
+* Coding Complications:
+
+The features looked simple in the functionality but we could realize there were a lot of intricate issues on how the code was structured. Implementing a feature to make the wiki link clickable was difficult as by design of the app.
+
+
+
 
 ### Application Screenshots:
 
