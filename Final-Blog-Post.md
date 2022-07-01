@@ -19,3 +19,9 @@ The sections of this blog post are as follows:
 ![image](https://user-images.githubusercontent.com/104304610/176970151-9d71904c-2250-410d-8f80-69ec39674618.png)
 ![image](https://user-images.githubusercontent.com/104304610/176970201-edab97e2-34bb-4ce0-9045-bcafd0e01d4b.png)
 
+### Application Screenshots:
+
+![image](https://user-images.githubusercontent.com/104303875/176970673-1f434d48-f159-45bc-8e81-3bbda12ebc68.png)
+![image](https://user-images.githubusercontent.com/104303875/176970774-6f716e81-b521-4a0d-aae0-d9d99b99cf16.png)
+![image](https://user-images.githubusercontent.com/104303875/176970810-d3032030-0806-47b4-b566-0407ecdc79ae.png)
+
