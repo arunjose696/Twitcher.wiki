@@ -6,6 +6,7 @@ The sections of this blog post are as follows:
 
 * Activity Diagram
 * User Stories
+* Technical difficulties we encountered and overcame
 * Application Screenshots
 * Updated and Additional Features
 
@@ -18,6 +19,13 @@ The sections of this blog post are as follows:
 
 ![image](https://user-images.githubusercontent.com/104304610/176970151-9d71904c-2250-410d-8f80-69ec39674618.png)
 ![image](https://user-images.githubusercontent.com/104304610/176970201-edab97e2-34bb-4ce0-9045-bcafd0e01d4b.png)
+
+### Technical difficulties we encountered and overcame:
+
+* Understanding and working on GitHub:
+
+We first struggled with understanding how to push, commit, and pull because we were absolutely new to GitHub. Both editing the blogs and the reports was difficult and annoying. Over time, things improved, but the early difficulty is still important to note.
+
 
 ### Application Screenshots:
 
