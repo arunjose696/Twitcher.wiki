@@ -221,3 +221,24 @@ The update made till date was presented to the tutor. Obtained final set of the 
 <b>Agenda for meeting with TA.</b>
 Could not meet TA. However few clarifications were required for the user settings feature and the location tracking. It was communicated via email and had discussion about it.
 
+<h1>Weekly report_(27/06/2022 – 04/07/2022)</h1>
+
+<b>Goals</b>
+# Implementation of navigational drawer for items like filter, export, delete
+# Implementation of delete feature for amdin.
+# Implementation of location tracking feature.
+# Update Readme.md
+# Prepare PPT and final report for final Presentation.
+
+<b>Completed</b>
+# Under add a bird tab and new text field was implemented which shows the current location in terms of latitude and longitude and also the provision for user to set his/her location preferences <b>Arun</b>
+# Implemented the navigational drawer feature in order to accomodate the filter, export and delete option. <b>Reshma</b>
+# Implementation of conditional viewing of delete button for admin users and also implemented functionality to delete the data from firebase older than 6 months. <b>Reshma</b>
+# Fixing error faced during the navigational drawer with page scroll not working <b>Arun</b>
+# Removed the previously existing export and filter button to incorporate in the navigational drawer. Also added onclick functionality in navigational drawer for them. <b>Arun</b>
+# Update of Readme file. <b>Maira</b>
+# Preparation of ppt for final presentation. <b>Arslan</b>
+# Preparation of final report. <b>Maira</b> and <b>Arslan</b>
+
+<b>Agenda for meeting with TA.</b>
+The progress so far was presented to the tutor. Regarding the location tracking, tutor suggested to provide with a text field where user can type in. Also discussed on final report as what needs to be included in it.
