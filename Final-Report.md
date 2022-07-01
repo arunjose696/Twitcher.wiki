@@ -43,7 +43,7 @@ We first struggled with understanding how to push, commit, and pull because we w
 
 * Coding Complications:
 
-The features looked simple in the functionality but we could realize there were a lot of intricate issues on how the code was structured. Implementing a feature to make the wiki link clickable was difficult as by design of the app.
+The features looked simple in the functionality but we could realize there were a lot of intricate issues on how the code was structured. Implementing a feature to make the wiki link clickable was difficult as by design of the app. As per clients requirement we used a folding cell in the app which would close when clicked but this would create a future conflict with the app and we tried out multiple options but all of them meant we would need to change the app drastically to make links clickable
 
 
 
