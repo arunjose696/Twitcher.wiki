@@ -10,6 +10,17 @@ The sections of this blog post are as follows:
 * Application Screenshots
 * Updated and Additional Features
 
+## Added Features:
+
+The app has the potent features listed below:
+
+* Add current location/ User preference location
+* Navigation drawer
+* Export birds data to excel file
+* Filter bird details in the selected date range
+* Log in page
+* Delete six months old birds data
+
 ## Activity Diagram
 
 ![image](https://user-images.githubusercontent.com/104303875/176967957-915efbe2-a8a9-4e4a-b18a-6f23a4040e48.png)
@@ -22,7 +33,9 @@ The sections of this blog post are as follows:
 
 ### Technical difficulties we encountered and overcame:
 
-There were numerous difficulties. We immediately became aware that none of us had any previous experience with Android development or a solid foundation in the Java language. Therefore, we were very confident that there would be a ton of obstacles in our way. The main technological obstacles we encountered while creating our application are summarized below.
+There were numerous difficulties. We immediately became aware that none of us had any previous experience with Android development or a solid foundation in the Java language. Therefore, we were very confident that there would be a ton of obstacles in our way. 
+
+The main technological obstacles we encountered while creating our application are summarized below:
 
 * Understanding and working on GitHub:
 
