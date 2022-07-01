@@ -22,6 +22,6 @@ The sections of this blog post are as follows:
 ### Application Screenshots:
 
 ![image](https://user-images.githubusercontent.com/104303875/176970673-1f434d48-f159-45bc-8e81-3bbda12ebc68.png)
-![image](https://user-images.githubusercontent.com/104303875/176970774-6f716e81-b521-4a0d-aae0-d9d99b99cf16.png)
+![image](https://user-images.githubusercontent.com/104303875/176971701-44c07e5f-76dc-408b-b0b7-8ebe76ba626c.png)
 ![image](https://user-images.githubusercontent.com/104303875/176970810-d3032030-0806-47b4-b566-0407ecdc79ae.png)
 
