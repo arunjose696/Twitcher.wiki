@@ -22,6 +22,8 @@ The sections of this blog post are as follows:
 
 ### Technical difficulties we encountered and overcame:
 
+There were numerous difficulties. We immediately became aware that none of us had any previous experience with Android development or a solid foundation in the Java language. Therefore, we were very confident that there would be a ton of obstacles in our way. The main technological obstacles we encountered while creating our application are summarized below.
+
 * Understanding and working on GitHub:
 
 We first struggled with understanding how to push, commit, and pull because we were absolutely new to GitHub. Both editing the blogs and the reports was difficult and annoying. Over time, things improved, but the early difficulty is still important to note.
