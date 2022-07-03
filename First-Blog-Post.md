@@ -1,16 +1,26 @@
-**Twitcher**
 
-**Bird Tracking**
+<h1 align="center" >Twitcher Team Presentation </h1>
+<div align="center"> 
+<img   width="50" height="50" src="https://user-images.githubusercontent.com/104304610/167716925-faea6f08-ab3f-4ba2-87f3-109c0548af0c.png" />
+</div>
 
-**Team Presentation**
-
-![Logo](https://user-images.githubusercontent.com/104304610/167716925-faea6f08-ab3f-4ba2-87f3-109c0548af0c.png)
-
+# Motivation
+<img   align="right" width="250" height="250" src="https://user-images.githubusercontent.com/40291569/177037632-8a1c1ed4-f509-4e9b-a32c-dacf77529406.png">
 
 
-Our team name is **Twitcher**
-Meaning of Twitcher is basically a birdwatcher whose main aim is to collect the sightings of 
-rare birds.
+TO the right is a popular meme of an old lady getting surprised while visiting twitter, As the app twitter rhymes with Twitcher the lady thinks twitter would be a bird tracking app 😆 . While choosing the name for the app we decided to make our name a response to this popular meme. We named our app twitcher.
+
+Twitching is a British term used to mean "the pursuit of a previously located rare bird." In North America, it is more often called chasing. The term twitcher, sometimes misapplied as a synonym for birder, is reserved for those who travel long distances to see a rare bird that would then be ticked, or counted on a list.[[2]](https://en.wikipedia.org/wiki/Birdwatching#cite_note-oddie-2)[[6]](https://en.wikipedia.org/wiki/Birdwatching#cite_note-Dooley,_Sean_2007-6) The term originated in the 1950s, when it was used to describe the nervous behaviour of Howard Medhurst, a British birdwatcher.[[7]](https://en.wikipedia.org/wiki/Birdwatching#cite_note-7) Earlier terms for those who chased rarities were pot-hunter, tally-hunter, or tick-hunter. The main goal of twitching is often to accumulate species on one's lists. Some birders engage in competition to accumulate the longest species list. The act of the pursuit itself is referred to as a twitch or a chase. A rare bird that stays long enough for people to see it is twitchable or chaseable
+
+
+
+
+
+
+
+
+
+
 
 **Meet the team**
 We are a group of four persons from India and Pakistan who have a real desire to see and learn about the process of making an app, as well as the challenges that come with it. Three Tasks has been assigned by professor to students for their final project (Get Home Safe, Bird Tracking and Money Control). A team of four students is required to make Project as I mentioned earlier. A group of four students, two of us are from ORBA (Maira Kamal & Muhammad Arslan) and other two are from DE (Arun & Reshma).
