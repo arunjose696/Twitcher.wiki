@@ -1,4 +1,10 @@
-# Basic Prototype
+
+
+
+<center> <h1  align="center">                    Basic Prototype </h1></center> 
+<div align="center"> 
+<img   width="50" height="50" src="https://user-images.githubusercontent.com/104304610/167716925-faea6f08-ab3f-4ba2-87f3-109c0548af0c.png" />
+</div>
 
 # What method did we use to collect the customer's requirements?
 
