@@ -22,11 +22,15 @@ In the picture to the right you could see a birder watching birds we have a capt
 
 The sections of this blog post are as follows:
 
+* Introduction
+* Motivation
+* Added Features
 * Activity Diagram
 * User Stories
 * Technical difficulties we encountered and overcame
 * Application Screenshots
-* Updated and Additional Features
+* Conclution
+
 
 ## Added Features:
 
