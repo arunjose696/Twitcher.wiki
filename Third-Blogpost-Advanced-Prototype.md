@@ -1,6 +1,12 @@
-<p align="center">
-<h1>Advanced Prototype</h1>
-</p>
+
+
+<center> <h1  align="center">                    Advanced Prototype </h1></center> 
+<div align="center"> 
+<img   width="50" height="50" src="https://user-images.githubusercontent.com/104304610/167716925-faea6f08-ab3f-4ba2-87f3-109c0548af0c.png" />
+</div>
+
+
+# Introduction
 Any milestone is one less than the final one, or at the very least one closer to it. As we inch closer to our final release, Team Twitcher welcomes you back to our blog. By the end of our third blog post, the four of us had come to the realization that spotting birds and following them using an app is no laughing matter.   On a more positive note, a significant portion of our application is ready to be released as an Advanced Prototype. Please read on to learn about the progress we've achieved and the obstacles we've overcome in order to produce the prototype and, for that matter, this blog.
 
 
