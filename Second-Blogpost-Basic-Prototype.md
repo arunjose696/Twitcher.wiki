@@ -6,6 +6,17 @@
 <img   width="50" height="50" src="https://user-images.githubusercontent.com/104304610/167716925-faea6f08-ab3f-4ba2-87f3-109c0548af0c.png" />
 </div>
 
+# Motivation
+<img   align="right" width="250" height="250" src="https://user-images.githubusercontent.com/40291569/177038325-413004f4-d211-4374-8b71-87910a971d44.png"/>
+
+
+
+In the team presentation the question we were asked was if the app we were building would do bird classification. This was a real concern as we wanted our app to be useful at the end so having a checklist and doing the bird tracking on the phone though digitalizing the process did not add much value compared to the old school way of tracking birds with a bird watchers diary. 
+Fortunately for us in the present day we live in we have pretrained models which are available that help to identify almost every image category surely we could also figure out one pretrained model which could do the bird classification effectively which we are making use in our current application
+
+
+
+
 # What method did we use to collect the customer's requirements?
 
 We met with our customer on a weekly basis and gathered specifications for our application. These meetings took place every Thursday from 9:00 a.m. to 11:00 a.m. We asked him about the prerequisites to learn more about his expectations for the app. This helped us understand the system's specifications and priorities. Our team brainstormed about the inputs and came up with extra critical features on top of the customer requirements.
