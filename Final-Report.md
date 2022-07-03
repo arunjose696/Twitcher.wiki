@@ -1,6 +1,19 @@
-# Final Report
+<center> <h1  align="center">                    Final Report </h1></center> 
 
 Sometimes what seems difficult to accomplish is actually rather simple. And occasionally, what we believe to be simple to accomplish requires a lot of time. Whatever has been accomplished remains a tangible testament to the laborious work that has gone into it, even if we choose to become consciously unaware of the time it took to achieve it. When we begin as absolute beginners yet end up being capable of supporting the weight of our big achievement, the accomplishment becomes even more enticing. No matter how short or long the project, working on it rewards the team with a learning curve that is inherently difficult to express. It is worthwhile to develop the sense of responsibility that the project, or rather, its deadlines, impose onto each team member. It is unquestionably the notion of owning the work one does that brings it to a close or, in the alternative, moves it closer to the desired outcome. We remain incredibly proud and confident in our ability to have completed what we once considered to be a huge task today. Welcome to Team Twitcher's  final blog post. The challenges we encountered while creating the application and how we overcome each one will be detailed in this blog post.
+
+## Motivation
+<img   align="right" width="250" height="250" src="https://user-images.githubusercontent.com/40291569/177036106-4fd4ffa5-ddd9-4560-ba77-545471c0ec1c.jpg"/>
+
+The idea of the ISEE project was to learn the process flow of a software development project and get to know the learnings and troubles that come along. Software development being a area which focusses mostly on problem solving we as a team wanted to implement a use case which could be usefull in some form. Bird tracking is one of the oldest hobbies of people across the world. Being a prolonged hobby the way people track birds are often the old school way with a bird watcher diary and  having a checklist for the bird spotting.
+
+
+In the new age of digital transformation ,we wanted to present to them a mobile application which could do these things on their phone so they dont need to carry a diary with them always. But the major highlight which we wanted to present was to integrate artificial intelligence capabilities for the app so the application by itself would predict the bird species the bird tracker spots.
+
+In the picture to the right you could see a birder watching birds we have a caption for it which says he is doing it wrong. One obvious reason is the bird is in his head and not in the camera frame 😆 . But a different reason is it would be better to use mobile application which has AI capabilities so the birder could learn about new species of birds while spotting them. Ours is a mobile app which could exactly do that.
+
+
+
 
 The sections of this blog post are as follows:
 
@@ -12,7 +25,8 @@ The sections of this blog post are as follows:
 
 ## Added Features:
 
-The app has the potent features listed below:
+The features in this app are listed in detail in the [`Readme.md`](https://github.com/arunjose696/Twitcher/blob/master/README.md) file. However here we would like to list down the features which were incrementally added after the ones we presented in the last [blog post](https://github.com/arunjose696/Twitcher/wiki/Third-Blogpost-Advanced-Prototype).
+
 
 * Add current location/ User preference location
 * Navigation drawer
@@ -53,3 +67,6 @@ The features looked simple in the functionality but we could realize there were 
 ![image](https://user-images.githubusercontent.com/104304610/176975252-466f4de3-b369-42e3-868d-4d15b1465a1a.png)
 
 
+## Conclusion
+
+The project ends with a lot of takeaways as we learned how to work in teams and how to divide tasks between members. The  deadlines, customer meetings, weekly reports, blogs, milestone presentations - all of these gave us an wholesome development both in terms of hard and soft skills. We could also experience the difficulties that might be faced in implementing minor changes based on the initial design decisions that are involved. There was less time to implement the coding conventions and formatting code. But we realize the importance of following the standards as it would definitely improve the programming experience.
