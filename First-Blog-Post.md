@@ -22,7 +22,7 @@ Twitching is a British term used to mean "the pursuit of a previously located ra
 
 
 
-**Meet the team**
+# Meet the team
 We are a group of four persons from India and Pakistan who have a real desire to see and learn about the process of making an app, as well as the challenges that come with it. Three Tasks has been assigned by professor to students for their final project (Get Home Safe, Bird Tracking and Money Control). A team of four students is required to make Project as I mentioned earlier. A group of four students, two of us are from ORBA (Maira Kamal & Muhammad Arslan) and other two are from DE (Arun & Reshma).
 
 **Arun Jose** is excited to be a part of this project because he wants to learn more about the full software development process. He has expertise and professional experience in Python and Java Script. His motivation towards this object is to create a user friendly interface where bird watchers can track and share information about birds.
@@ -56,7 +56,7 @@ No task is simple, particularly when it is your first. We are certainly concerne
 * We selected Twitcher because of its meaning and also majority of members voted for this name. Twitcher is basically a birdwatcher whose main aim is to collect the sightings of rare birds.
 * Did the same thing for Logo and finalized the logo as well after considering multiple options and detailed research on the logo of few well known Bird tracking applications. Flexibly shift roles - This necessitates a good knowledge transfer within the team. If something or, sadly, someone falls short, all four of us should be prepared to exchange hands.
 
-Mit freundlichen Grüßen,
+
 
 
 **Team Twitcher**
