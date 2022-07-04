@@ -206,6 +206,7 @@ The update made till date was presented to the tutor. Obtained final set of the 
 # Implementation of the date filter feature
 # Implementation of user settings feature.
 # Update Readme.md for the final application features
+# Update Activity Diagram
 
 <b>Progress</b>
 # Implemenation of export data feature to extract all the birds data saved in the database along with images in the excel sheet. <b>Arun</b>
