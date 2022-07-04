@@ -212,6 +212,7 @@ The update made till date was presented to the tutor. Obtained final set of the 
 # In the list of birds activity, implementation of date filter functionality to list only the birds in particular range. <b>Arun</b>
 # Created a clickable link for the login of admin users in the main activity. Also created new activity for login page which on successful login redirects to List of birds page. <b>Reshma</b>
 # Update of Readme file. <b>Arslan</b> and <b>Maira</b>
+# Update Activity Diagram and according to new features and options in the application divided activity diagram into two parts. <b>Arslan</b> and <b>Maira</b>
 
 <b>Goals for next week</b>
 # Implement navigational drawer for accomodating the export, filter and delete option.
