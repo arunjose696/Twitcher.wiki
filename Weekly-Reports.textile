@@ -228,7 +228,7 @@ Could not meet TA. However few clarifications were required for the user setting
 # Implementation of navigational drawer for items like filter, export, delete
 # Implementation of delete feature for amdin.
 # Implementation of location tracking feature.
-# Update Readme.md
+# Update Readme.md with updated and additional features
 # Prepare PPT and final report for final Presentation.
 
 <b>Completed</b>
