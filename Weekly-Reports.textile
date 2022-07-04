@@ -238,6 +238,7 @@ Could not meet TA. However few clarifications were required for the user setting
 # Fixing error faced during the navigational drawer with page scroll not working <b>Arun</b>
 # Removed the previously existing export and filter button to incorporate in the navigational drawer. Also added onclick functionality in navigational drawer for them. <b>Arun</b>
 # Update of Readme file. <b>Maira</b>
+# Update User Stories in accordance to the new features of the application. <b>Arslan</b>
 # Preparation of ppt for final presentation. <b>Arslan</b>
 # Preparation of final report. <b>Maira</b> and <b>Arslan</b>
 
