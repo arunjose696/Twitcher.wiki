@@ -80,4 +80,8 @@ The features looked simple in the functionality but we could realize there were 
 
 The project ends with a lot of takeaways as we learned how to work in teams and how to divide tasks between members. The  deadlines, customer meetings, weekly reports, blogs, milestone presentations - all of these gave us an wholesome development both in terms of hard and soft skills. We could also experience the difficulties that might be faced in implementing minor changes based on the initial design decisions that are involved. There was less time to implement the coding conventions and formatting code. But we realize the importance of following the standards as it would definitely improve the programming experience.
 
+You can try out the app by downloading apk
+
+https://github.com/arunjose696/Twitcher/tree/master/app
+
 **Team- Twitcher**
