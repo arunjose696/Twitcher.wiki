@@ -82,6 +82,6 @@ The project ends with a lot of takeaways as we learned how to work in teams and 
 
 You can try out the app by downloading apk
 
-https://github.com/arunjose696/Twitcher/tree/master/app
+https://github.com/arunjose696/Twitcher/tree/master/apk
 
 **Team- Twitcher**
